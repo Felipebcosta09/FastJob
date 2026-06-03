@@ -1,0 +1,516 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+  background: #f3f2ef;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.header {
+  width: 100%;
+
+  background: #0a66c2;
+
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+
+  color: white;
+}
+
+.logo {
+  font-size: 1.8rem;
+
+  font-weight: 700;
+}
+
+.search-box input {
+  width: 350px;
+
+  height: 40px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  padding: 0 15px;
+}
+
+.menu {
+  display: flex;
+
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+
+  gap: 10px;
+}
+
+.btn-publicar,
+.btn-sair {
+  width: auto;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.btn-publicar {
+  background: white;
+
+  color: #0a66c2;
+}
+
+.btn-sair {
+  background: #004182;
+
+  color: white;
+}
+
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+
+.home-container {
+  max-width: 1400px;
+
+  margin: 30px auto;
+
+  display: grid;
+
+  grid-template-columns: 300px 1fr;
+
+  gap: 20px;
+
+  padding: 0 20px;
+}
+
+/* ========================= */
+/* PERFIL */
+/* ========================= */
+
+.perfil-card {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  height: fit-content;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.foto-perfil {
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+
+  background: #f3f2ef;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 3rem;
+}
+
+.perfil-card h2 {
+  text-align: center;
+}
+
+.perfil-card p {
+  text-align: center;
+
+  color: #666;
+}
+
+.estatisticas {
+  margin-top: 20px;
+
+  display: flex;
+
+  justify-content: space-around;
+}
+
+.stat {
+  text-align: center;
+}
+
+/* ========================= */
+/* FEED */
+/* ========================= */
+
+.feed-servicos {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.feed-header {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.servico-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.servico-card:hover {
+  transform: translateY(-5px);
+}
+
+.infos-servico {
+  display: flex;
+
+  gap: 20px;
+
+  margin-top: 15px;
+
+  color: #666;
+}
+
+.btn-candidatar {
+  margin-top: 20px;
+
+  border: none;
+
+  background: #0a66c2;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.sem-servicos {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media (max-width: 900px) {
+  .home-container {
+    grid-template-columns: 1fr;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .header {
+    flex-wrap: wrap;
+
+    height: auto;
+
+    padding: 15px;
+
+    gap: 10px;
+  }
+}
+/* ========================= */
+/* PERFIL */
+/* ========================= */
+
+.perfil-container {
+  max-width: 900px;
+
+  margin: 40px auto;
+
+  padding: 0 20px;
+}
+
+.foto-perfil-grande {
+  width: 140px;
+  height: 140px;
+
+  border-radius: 50%;
+
+  background: #f3f2ef;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 4rem;
+
+  margin: 0 auto 20px;
+}
+
+.perfil-info {
+  margin-top: 15px;
+
+  padding: 12px;
+
+  background: #f8f9fa;
+
+  border-radius: 10px;
+}
+
+.perfil-info p {
+  margin: 0;
+}
+
+#perfilSobre {
+  width: 100%;
+
+  resize: none;
+
+  border: 1px solid #ccc;
+
+  border-radius: 10px;
+
+  padding: 15px;
+
+  margin-top: 10px;
+
+  outline: none;
+}
+
+#perfilSobre:focus {
+  border-color: #0a66c2;
+}
+
+#btnSalvarPerfil {
+  width: 100%;
+
+  margin-top: 20px;
+
+  border: none;
+
+  background: #0a66c2;
+
+  color: white;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 600;
+}
+
+#btnSalvarPerfil:hover {
+  background: #004182;
+}
+#fotoPerfil {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+}
+
+.foto-perfil-grande {
+  overflow: hidden;
+}
+/* ========================= */
+/* DASHBOARD */
+/* ========================= */
+
+.dashboard-container {
+  max-width: 1200px;
+
+  margin: 40px auto;
+
+  padding: 0 20px;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 30px;
+
+  text-align: center;
+}
+
+.dashboard-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+  margin-bottom: 15px;
+
+  color: #555;
+}
+
+.dashboard-card span {
+  font-size: 2rem;
+
+  font-weight: 700;
+
+  color: #0a66c2;
+}
+/* ========================= */
+/* STATUS DOS SERVIÇOS */
+/* ========================= */
+
+.status-servico {
+  display: inline-block;
+
+  padding: 8px 15px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin: 10px 0;
+}
+
+/* ABERTO */
+
+.Aberto {
+  background: #d4edda;
+
+  color: #155724;
+}
+
+/* EM ANDAMENTO */
+
+.Em-andamento {
+  background: #fff3cd;
+
+  color: #856404;
+}
+
+/* CONCLUÍDO */
+
+.Concluído {
+  background: #cce5ff;
+
+  color: #004085;
+}
+.foto-perfil {
+  overflow: hidden;
+}
+
+#fotoHome {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+}
+.chat-container {
+  max-width: 1000px;
+
+  margin: 30px auto;
+
+  padding: 20px;
+}
+
+.chat-mensagens {
+  height: 500px;
+
+  overflow-y: auto;
+
+  margin-bottom: 20px;
+}
+
+.chat-enviar {
+  display: flex;
+
+  gap: 10px;
+}
+
+.chat-enviar input {
+  flex: 1;
+
+  padding: 15px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 10px;
+}

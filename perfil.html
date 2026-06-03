@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Meu Perfil - JobFast</title>
+
+    <link rel="stylesheet" href="css/home.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="header">
+      <div class="logo">JobFast</div>
+
+      <div class="header-actions">
+        <button
+          class="btn-publicar"
+          onclick="window.location.href = 'home.html'"
+        >
+          Voltar
+        </button>
+
+        <button class="btn-sair" onclick="logout()">Sair</button>
+      </div>
+    </header>
+
+    <!-- PERFIL -->
+
+    <main class="perfil-container">
+      <div class="perfil-card">
+        <div class="foto-perfil-grande">
+          <img id="fotoPerfil" src="" alt="Foto de Perfil" />
+        </div>
+
+        <div class="input-box">
+          <label> Foto de Perfil </label>
+
+          <input type="file" id="inputFoto" accept="image/*" />
+        </div>
+
+        <h1 id="perfilNome">Usuário</h1>
+
+        <p id="perfilCidade">Cidade</p>
+
+        <div class="perfil-info">
+          <p>
+            <strong> Idade: </strong>
+
+            <span id="perfilIdade"> - </span>
+          </p>
+        </div>
+
+        <div class="perfil-info">
+          <p>
+            <strong> Trabalhos Concluídos: </strong>
+
+            <span id="perfilTrabalhos"> 0 </span>
+          </p>
+        </div>
+
+        <div class="perfil-info">
+          <p>
+            <strong> Avaliação Média: </strong>
+
+            <span id="perfilNota"> 0.0 </span>
+          </p>
+        </div>
+
+        <div class="input-box">
+          <label> Sobre Mim </label>
+
+          <textarea
+            id="perfilSobre"
+            rows="5"
+            placeholder="Conte um pouco sobre você..."
+          ></textarea>
+        </div>
+
+        <button id="btnSalvarPerfil">Salvar Perfil</button>
+      </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/perfil.js"></script>
+  </body>
+</html>

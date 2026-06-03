@@ -1,0 +1,35 @@
+<!doctype html>
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Chat</title>
+
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">JobFast Chat</div>
+
+      <div class="header-actions">
+        <button class="btn-publicar" onclick="history.back()">Voltar</button>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div id="chatMensagens" class="chat-mensagens"></div>
+
+      <div class="chat-enviar">
+        <input type="text" id="mensagem" placeholder="Digite sua mensagem..." />
+
+        <button id="btnEnviar">Enviar</button>
+      </div>
+    </main>
+
+    <script src="js/chat.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Selecionar Participantes</title>
+
+    <link rel="stylesheet" href="css/home.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">JobFast</div>
+
+      <div class="header-actions">
+        <button
+          class="btn-publicar"
+          onclick="window.location.href = 'meus-servicos.html'"
+        >
+          Voltar
+        </button>
+
+        <button class="btn-sair" onclick="logout()">Sair</button>
+      </div>
+    </header>
+
+    <main class="home-container">
+      <section class="feed-servicos">
+        <div class="feed-header">
+          <h2>Selecionar Participantes</h2>
+        </div>
+
+        <div id="listaCandidatos"></div>
+
+        <button id="btnSalvarSelecao" class="btn-candidatar">
+          Salvar Seleção
+        </button>
+      </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/selecao.js"></script>
+  </body>
+</html>

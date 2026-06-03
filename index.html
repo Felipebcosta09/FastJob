@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>JobFast - Login</title>
+
+    <!-- CSS DA ÁREA DE LOGIN -->
+    <link rel="stylesheet" href="css/auth.css" />
+
+    <!-- FONTE -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="container">
+      <!-- CARD DE LOGIN -->
+      <div class="card">
+        <!-- LOGO -->
+        <h1>JobFast</h1>
+
+        <!-- SUBTÍTULO -->
+        <p class="subtitle">Encontre serviços temporários rapidamente</p>
+
+        <!-- FORMULÁRIO -->
+        <form id="loginForm">
+          <!-- CPF OU EMAIL -->
+          <div class="input-box">
+            <label> CPF ou E-mail </label>
+
+            <input
+              type="text"
+              id="login"
+              placeholder="Digite seu CPF ou e-mail"
+              required
+            />
+          </div>
+
+          <!-- SENHA -->
+          <div class="input-box">
+            <label> Senha </label>
+
+            <input
+              type="password"
+              id="senha"
+              placeholder="Digite sua senha"
+              required
+            />
+          </div>
+
+          <!-- BOTÃO -->
+          <button type="submit">Entrar</button>
+        </form>
+
+        <!-- LINK CADASTRO -->
+        <p class="cadastro">
+          Não possui conta?
+
+          <a href="cadastro.html"> Criar conta </a>
+        </p>
+      </div>
+    </div>
+
+    <!-- SCRIPT DE AUTENTICAÇÃO -->
+    <script src="js/auth.js"></script>
+  </body>
+</html>

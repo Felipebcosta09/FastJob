@@ -1,0 +1,127 @@
+<!doctype html>
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>JobFast</title>
+
+    <link rel="stylesheet" href="css/home.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="header">
+      <!-- LOGO -->
+      <div class="logo">JobFast</div>
+
+      <!-- BUSCA -->
+
+      <div class="search-box">
+        <input type="text" id="campoBusca" placeholder="Buscar serviços..." />
+
+        <select id="filtroCategoria">
+          <option value="">Todas Categorias</option>
+
+          <option value="Eventos">Eventos</option>
+
+          <option value="Limpeza">Limpeza</option>
+
+          <option value="Construção Civil">Construção Civil</option>
+
+          <option value="Tecnologia">Tecnologia</option>
+
+          <option value="Transporte">Transporte</option>
+
+          <option value="Segurança">Segurança</option>
+        </select>
+      </div>
+
+      <!-- MENU -->
+
+      <nav class="menu">
+        <a href="home.html"> Início </a>
+
+        <a href="perfil.html"> Perfil </a>
+
+        <a href="minhas-candidaturas.html"> Minhas Candidaturas </a>
+
+        <a href="meus-servicos.html"> Meus Serviços </a>
+
+        <a href="dashboard.html"> Dashboard </a>
+
+        <a href="notificacoes.html"> 🔔 Notificações </a>
+      </nav>
+
+      <!-- AÇÕES -->
+
+      <div class="header-actions">
+        <button
+          class="btn-publicar"
+          onclick="window.location.href = 'publicar.html'"
+        >
+          + Publicar Serviço
+        </button>
+
+        <button class="btn-sair" onclick="logout()">Sair</button>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+
+    <main class="home-container">
+      <!-- PERFIL -->
+
+      <aside class="perfil-card">
+        <div class="foto-perfil">
+          <img id="fotoHome" src="" alt="Perfil" />
+        </div>
+
+        <h2 id="nomeUsuario">Usuário</h2>
+
+        <p id="cidadeUsuario">Cidade</p>
+
+        <div class="estatisticas">
+          <div class="stat">
+            <strong id="totalTrabalhos">0</strong>
+            <span>Trabalhos</span>
+          </div>
+
+          <div class="stat">
+            <strong id="notaUsuario">0.0</strong>
+            <span>Nota</span>
+          </div>
+
+          <div class="stat">
+            <strong id="servicosPublicados">0</strong>
+            <span>Serviços</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- FEED -->
+
+      <section class="feed-servicos">
+        <div class="feed-header">
+          <h2>Serviços Disponíveis</h2>
+        </div>
+
+        <div id="listaServicos">
+          <!-- CARDS GERADOS PELO JS -->
+        </div>
+      </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/servicos.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
